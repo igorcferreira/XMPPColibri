@@ -1,0 +1,59 @@
+PODS:
+  - CocoaAsyncSocket (7.6.4)
+  - CocoaLumberjack (3.6.1):
+    - CocoaLumberjack/Core (= 3.6.1)
+  - CocoaLumberjack/Core (3.6.1)
+  - GoogleWebRTC (1.1.29400)
+  - Keys (1.0.1)
+  - KissXML (5.3.1):
+    - KissXML/All (= 5.3.1)
+  - KissXML/Additions (5.3.1):
+    - KissXML/Core
+  - KissXML/All (5.3.1):
+    - KissXML/Additions
+    - KissXML/Core
+  - KissXML/Core (5.3.1)
+  - libidn (1.35)
+  - Notifiable (1.2.6)
+  - XMPPFramework (4.0.0):
+    - XMPPFramework/default (= 4.0.0)
+  - XMPPFramework/default (4.0.0):
+    - CocoaAsyncSocket (~> 7.6)
+    - CocoaLumberjack
+    - KissXML (~> 5.2)
+    - libidn (~> 1.35)
+
+DEPENDENCIES:
+  - GoogleWebRTC
+  - Keys (from `Pods/CocoaPodsKeys`)
+  - Notifiable (~> 1.2)
+  - XMPPFramework (from `./XMPPFramework`)
+
+SPEC REPOS:
+  trunk:
+    - CocoaAsyncSocket
+    - CocoaLumberjack
+    - GoogleWebRTC
+    - KissXML
+    - libidn
+    - Notifiable
+
+EXTERNAL SOURCES:
+  Keys:
+    :path: Pods/CocoaPodsKeys
+  XMPPFramework:
+    :path: "./XMPPFramework"
+
+SPEC CHECKSUMS:
+  CocoaAsyncSocket: 694058e7c0ed05a9e217d1b3c7ded962f4180845
+  CocoaLumberjack: b17ae15142558d08bbacf69775fa10c4abbebcc9
+  GoogleWebRTC: cfb83bc346435a17fe06bb05f04ad826b858a7fb
+  Keys: a576f4c9c1c641ca913a959a9c62ed3f215a8de9
+  KissXML: 5c8e0f2e8b9f071d3e1ae123dec3eb5da615c10c
+  libidn: e4576a956b797c584c77aaedfc6e3dd639b61bdc
+  Notifiable: 5a5fa6bd36d76cccdf1598582ed33ea92b3845b3
+  XMPPFramework: 5d31ff9f73dce031b24bc49bcf88093627a3a86e
+
+PODFILE CHECKSUM: aaca6db0c25fb45481d6781e831345727d0c541c
+
+COCOAPODS: 1.10.1

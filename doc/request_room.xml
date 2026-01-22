@@ -1,0 +1,10 @@
+<iq from="ko5cxtlruwrsndfe@meet.jitsi/E47207ED-0F61-4FE5-8523-09A0F8903A9B" id="65436FA0-EE45-4B6C-801C-F9A8AABB0B60" to="focus.meet.jitsi" type="set">
+	<conference room="TestName@muc.meet.jitsi" xmlns="http://jitsi.org/protocol/focus">
+		<content name="audio">
+			<channel endpoint="TestName@muc.meet.jitsi" initiator="true"/>
+		</content>
+		<content name="video">
+			<channel endpoint="TestName@muc.meet.jitsi" initiator="true" last-n="2"/>
+		</content>
+	</conference>
+</iq>

@@ -1,0 +1,11 @@
+<presence from="testname@muc.meet.jitsi/015ce964" to="scc-ruxpsywry9ra@meet.jitsi/71F245B8-347F-43CC-B7F9-9C1A0CDB334E" xmlns="jabber:client">
+	<c hash="sha-1" node="http://jitsi.org/jitsimeet" ver="12a0JlElgsvtkqcjvfNtayNtIdw=" xmlns="http://jabber.org/protocol/caps"/>
+	<avatar-id>119f941c2b2718f3e72c5c9c707dc057</avatar-id>
+	<nick xmlns="http://jabber.org/protocol/nick">Test user</nick>
+	<audiomuted xmlns="http://jitsi.org/jitmeet/audio">false</audiomuted>
+	<videoType xmlns="http://jitsi.org/jitmeet/video">camera</videoType>
+	<videomuted xmlns="http://jitsi.org/jitmeet/video">false</videomuted>
+	<x xmlns="http://jabber.org/protocol/muc#user">
+		<item affiliation="none" jid="zzy7eqfoiblkfryc@meet.jitsi/Cjxj5XOY" role="participant"/>
+	</x>
+</presence>

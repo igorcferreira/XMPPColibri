@@ -1,0 +1,809 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 51;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		6321145FCE5175FAE1A73C9E /* Pods_XMPPColibri.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 526E8D1263213EFFE8D184C9 /* Pods_XMPPColibri.framework */; };
+		782E586B2428D8AF00CDFF55 /* TrackMuteDetector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 782E586A2428D8AF00CDFF55 /* TrackMuteDetector.swift */; };
+		783498A0239E8AC600ADA6F8 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7834989F239E8AC600ADA6F8 /* AppDelegate.swift */; };
+		783498A9239E8AC700ADA6F8 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 783498A8239E8AC700ADA6F8 /* Assets.xcassets */; };
+		783498AC239E8AC700ADA6F8 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 783498AA239E8AC700ADA6F8 /* LaunchScreen.storyboard */; };
+		783498E7239FBBD100ADA6F8 /* CallManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 783498E6239FBBD100ADA6F8 /* CallManager.swift */; };
+		783498E9239FEC7E00ADA6F8 /* SignalingCommunication.swift in Sources */ = {isa = PBXBuildFile; fileRef = 783498E8239FEC7E00ADA6F8 /* SignalingCommunication.swift */; };
+		783F09942411204E003B288A /* DDXMLElement+Jicofo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 783F09932411204E003B288A /* DDXMLElement+Jicofo.swift */; };
+		783F099624114099003B288A /* VideoResolution.swift in Sources */ = {isa = PBXBuildFile; fileRef = 783F099524114099003B288A /* VideoResolution.swift */; };
+		784A69272447855400D3F105 /* XMPPColibriJingleTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 784A69262447855400D3F105 /* XMPPColibriJingleTests.swift */; };
+		784A692C244867C300D3F105 /* jingle_candidate.xml in Resources */ = {isa = PBXBuildFile; fileRef = 784A692B244867C300D3F105 /* jingle_candidate.xml */; };
+		78518E3E23A79D6900982A0A /* VideoViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 78518E2C23A79D6900982A0A /* VideoViewController.xib */; };
+		78518E3F23A79D6900982A0A /* VideoViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78518E2D23A79D6900982A0A /* VideoViewController.swift */; };
+		78518E4023A79D6900982A0A /* MainViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 78518E2F23A79D6900982A0A /* MainViewController.xib */; };
+		78518E4123A79D6900982A0A /* MainViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78518E3023A79D6900982A0A /* MainViewController.swift */; };
+		78518E4223A79D6900982A0A /* Config.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78518E3123A79D6900982A0A /* Config.swift */; };
+		78518E4923A79D6900982A0A /* RTCStates.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78518E3B23A79D6900982A0A /* RTCStates.swift */; };
+		7851A63123AA85DA00D32FA5 /* UserInformation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7851A63023AA85DA00D32FA5 /* UserInformation.swift */; };
+		786581BD240558E300A99250 /* Logger.swift in Sources */ = {isa = PBXBuildFile; fileRef = 786581BC240558E300A99250 /* Logger.swift */; };
+		788321DE242B788600AB4B97 /* JitsiStatsMessage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 788321DD242B788600AB4B97 /* JitsiStatsMessage.swift */; };
+		7883F56F2445D8480075FEC9 /* jingle_accept.xml in Resources */ = {isa = PBXBuildFile; fileRef = 7883F56E2445D8480075FEC9 /* jingle_accept.xml */; };
+		789FDD4F23B0E6E000E94613 /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 789FDD4E23B0E6E000E94613 /* NotificationService.swift */; };
+		789FDD5123B0EDDF00E94613 /* NotificationConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 789FDD5023B0EDDF00E94613 /* NotificationConfig.swift */; };
+		789FDD5323B0F67500E94613 /* CallKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 789FDD5223B0F67500E94613 /* CallKit.framework */; };
+		789FDD5523B0F67C00E94613 /* PushKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 789FDD5423B0F67C00E94613 /* PushKit.framework */; };
+		78A1267723A170FC0020A87C /* XMPPColibriIntegrationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78A1267623A170FC0020A87C /* XMPPColibriIntegrationTests.swift */; };
+		78A32D3A23C4ED60008D8BCA /* DataChannelHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78A32D3923C4ED5F008D8BCA /* DataChannelHandler.swift */; };
+		78A9A65D23C635F400103D02 /* RTCLegacyStatsReport+Jicofo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78A9A65C23C635F400103D02 /* RTCLegacyStatsReport+Jicofo.swift */; };
+		78A9A65F23C7B0A000103D02 /* NSUserActivity+CallKit.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78A9A65E23C7B0A000103D02 /* NSUserActivity+CallKit.swift */; };
+		78B0DFDB23D9EF6C004343A2 /* SessionControl.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78B0DFDA23D9EF6C004343A2 /* SessionControl.swift */; };
+		78B57096242D15890073BCE9 /* ConnectionType.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78B57095242D15880073BCE9 /* ConnectionType.swift */; };
+		78CE28C923AA887200270F31 /* UserInformation+XMPP.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78CE28C823AA887200270F31 /* UserInformation+XMPP.swift */; };
+		78CE28CB23AA889000270F31 /* SignalingCommunicationDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78CE28CA23AA889000270F31 /* SignalingCommunicationDelegate.swift */; };
+		78CE28D623ABEEEE00270F31 /* CallManagerState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78CE28D523ABEEEE00270F31 /* CallManagerState.swift */; };
+		78CE28D823ABFC5500270F31 /* PeerConnectionSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78CE28D723ABFC5500270F31 /* PeerConnectionSession.swift */; };
+		78CE28DC23AD051800270F31 /* CallManagerDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78CE28DB23AD051800270F31 /* CallManagerDelegate.swift */; };
+		78CE28DE23AD26B300270F31 /* CallKitInteractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78CE28DD23AD26B300270F31 /* CallKitInteractor.swift */; };
+		D999FEE84573291148E1956D /* Pods_XMPPColibriTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 0E326F76C806390868B4ECC9 /* Pods_XMPPColibriTests.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		783498B3239E8AC700ADA6F8 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 78349894239E8AC500ADA6F8 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7834989B239E8AC600ADA6F8;
+			remoteInfo = XMPPColibri;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		783498E4239EAE6B00ADA6F8 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		037621428488365D73F851C6 /* Pods-XMPPColibriTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-XMPPColibriTests.debug.xcconfig"; path = "Target Support Files/Pods-XMPPColibriTests/Pods-XMPPColibriTests.debug.xcconfig"; sourceTree = "<group>"; };
+		0DDAFD5BF31D1F29556B40F2 /* Pods-XMPPColibri.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-XMPPColibri.release.xcconfig"; path = "Target Support Files/Pods-XMPPColibri/Pods-XMPPColibri.release.xcconfig"; sourceTree = "<group>"; };
+		0E326F76C806390868B4ECC9 /* Pods_XMPPColibriTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_XMPPColibriTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		0E9B409B4AF6ED15D2FA8DD5 /* Pods_XMPPColibri_XMPPColibriUITests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_XMPPColibri_XMPPColibriUITests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		526E8D1263213EFFE8D184C9 /* Pods_XMPPColibri.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_XMPPColibri.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		5751710230088222B41B391C /* Pods-XMPPColibri-XMPPColibriUITests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-XMPPColibri-XMPPColibriUITests.debug.xcconfig"; path = "Target Support Files/Pods-XMPPColibri-XMPPColibriUITests/Pods-XMPPColibri-XMPPColibriUITests.debug.xcconfig"; sourceTree = "<group>"; };
+		583901799ECE472249A4F324 /* Pods-XMPPColibri-XMPPColibriUITests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-XMPPColibri-XMPPColibriUITests.release.xcconfig"; path = "Target Support Files/Pods-XMPPColibri-XMPPColibriUITests/Pods-XMPPColibri-XMPPColibriUITests.release.xcconfig"; sourceTree = "<group>"; };
+		782E586A2428D8AF00CDFF55 /* TrackMuteDetector.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = TrackMuteDetector.swift; sourceTree = "<group>"; };
+		7834989C239E8AC600ADA6F8 /* XMPPColibri.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = XMPPColibri.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7834989F239E8AC600ADA6F8 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		783498A8239E8AC700ADA6F8 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		783498AB239E8AC700ADA6F8 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		783498AD239E8AC700ADA6F8 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		783498B2239E8AC700ADA6F8 /* XMPPColibriTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = XMPPColibriTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		783498B8239E8AC700ADA6F8 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		783498E6239FBBD100ADA6F8 /* CallManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CallManager.swift; sourceTree = "<group>"; };
+		783498E8239FEC7E00ADA6F8 /* SignalingCommunication.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignalingCommunication.swift; sourceTree = "<group>"; };
+		783F09932411204E003B288A /* DDXMLElement+Jicofo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DDXMLElement+Jicofo.swift"; sourceTree = "<group>"; };
+		783F099524114099003B288A /* VideoResolution.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoResolution.swift; sourceTree = "<group>"; };
+		784A69262447855400D3F105 /* XMPPColibriJingleTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XMPPColibriJingleTests.swift; sourceTree = "<group>"; };
+		784A692B244867C300D3F105 /* jingle_candidate.xml */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = jingle_candidate.xml; sourceTree = "<group>"; };
+		78518E2C23A79D6900982A0A /* VideoViewController.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = VideoViewController.xib; sourceTree = "<group>"; };
+		78518E2D23A79D6900982A0A /* VideoViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = VideoViewController.swift; sourceTree = "<group>"; };
+		78518E2F23A79D6900982A0A /* MainViewController.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = MainViewController.xib; sourceTree = "<group>"; };
+		78518E3023A79D6900982A0A /* MainViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = MainViewController.swift; sourceTree = "<group>"; };
+		78518E3123A79D6900982A0A /* Config.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Config.swift; sourceTree = "<group>"; };
+		78518E3B23A79D6900982A0A /* RTCStates.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RTCStates.swift; sourceTree = "<group>"; };
+		78518E4E23A804F300982A0A /* WebRTC.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = WebRTC.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		7851A63023AA85DA00D32FA5 /* UserInformation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserInformation.swift; sourceTree = "<group>"; };
+		786581BC240558E300A99250 /* Logger.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Logger.swift; sourceTree = "<group>"; };
+		788321DD242B788600AB4B97 /* JitsiStatsMessage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JitsiStatsMessage.swift; sourceTree = "<group>"; };
+		7883F56E2445D8480075FEC9 /* jingle_accept.xml */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = jingle_accept.xml; sourceTree = "<group>"; };
+		789FDD4C23B0E26F00E94613 /* XMPPColibri.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = XMPPColibri.entitlements; sourceTree = "<group>"; };
+		789FDD4E23B0E6E000E94613 /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
+		789FDD5023B0EDDF00E94613 /* NotificationConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationConfig.swift; sourceTree = "<group>"; };
+		789FDD5223B0F67500E94613 /* CallKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CallKit.framework; path = System/Library/Frameworks/CallKit.framework; sourceTree = SDKROOT; };
+		789FDD5423B0F67C00E94613 /* PushKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = PushKit.framework; path = System/Library/Frameworks/PushKit.framework; sourceTree = SDKROOT; };
+		78A1267223A168010020A87C /* JitsiSDPHelper.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = JitsiSDPHelper.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		78A1267623A170FC0020A87C /* XMPPColibriIntegrationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XMPPColibriIntegrationTests.swift; sourceTree = "<group>"; };
+		78A32D3923C4ED5F008D8BCA /* DataChannelHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataChannelHandler.swift; sourceTree = "<group>"; };
+		78A9A65C23C635F400103D02 /* RTCLegacyStatsReport+Jicofo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RTCLegacyStatsReport+Jicofo.swift"; sourceTree = "<group>"; };
+		78A9A65E23C7B0A000103D02 /* NSUserActivity+CallKit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "NSUserActivity+CallKit.swift"; sourceTree = "<group>"; };
+		78B0DFDA23D9EF6C004343A2 /* SessionControl.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionControl.swift; sourceTree = "<group>"; };
+		78B57095242D15880073BCE9 /* ConnectionType.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ConnectionType.swift; sourceTree = "<group>"; };
+		78CE28C823AA887200270F31 /* UserInformation+XMPP.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UserInformation+XMPP.swift"; sourceTree = "<group>"; };
+		78CE28CA23AA889000270F31 /* SignalingCommunicationDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignalingCommunicationDelegate.swift; sourceTree = "<group>"; };
+		78CE28D523ABEEEE00270F31 /* CallManagerState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CallManagerState.swift; sourceTree = "<group>"; };
+		78CE28D723ABFC5500270F31 /* PeerConnectionSession.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = PeerConnectionSession.swift; sourceTree = "<group>"; };
+		78CE28DB23AD051800270F31 /* CallManagerDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CallManagerDelegate.swift; sourceTree = "<group>"; };
+		78CE28DD23AD26B300270F31 /* CallKitInteractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CallKitInteractor.swift; sourceTree = "<group>"; };
+		B22D38E170812AFD293C2B8C /* Pods-XMPPColibri.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-XMPPColibri.debug.xcconfig"; path = "Target Support Files/Pods-XMPPColibri/Pods-XMPPColibri.debug.xcconfig"; sourceTree = "<group>"; };
+		E40E89EE533F950C720FAFCB /* Pods-XMPPColibriTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-XMPPColibriTests.release.xcconfig"; path = "Target Support Files/Pods-XMPPColibriTests/Pods-XMPPColibriTests.release.xcconfig"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		78349899239E8AC600ADA6F8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6321145FCE5175FAE1A73C9E /* Pods_XMPPColibri.framework in Frameworks */,
+				789FDD5323B0F67500E94613 /* CallKit.framework in Frameworks */,
+				789FDD5523B0F67C00E94613 /* PushKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		783498AF239E8AC700ADA6F8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D999FEE84573291148E1956D /* Pods_XMPPColibriTests.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0C11C3116620525A98D30618 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				B22D38E170812AFD293C2B8C /* Pods-XMPPColibri.debug.xcconfig */,
+				0DDAFD5BF31D1F29556B40F2 /* Pods-XMPPColibri.release.xcconfig */,
+				5751710230088222B41B391C /* Pods-XMPPColibri-XMPPColibriUITests.debug.xcconfig */,
+				583901799ECE472249A4F324 /* Pods-XMPPColibri-XMPPColibriUITests.release.xcconfig */,
+				037621428488365D73F851C6 /* Pods-XMPPColibriTests.debug.xcconfig */,
+				E40E89EE533F950C720FAFCB /* Pods-XMPPColibriTests.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		63C850BA04FA119F36A550D2 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				789FDD5423B0F67C00E94613 /* PushKit.framework */,
+				789FDD5223B0F67500E94613 /* CallKit.framework */,
+				78518E4E23A804F300982A0A /* WebRTC.framework */,
+				78A1267223A168010020A87C /* JitsiSDPHelper.framework */,
+				526E8D1263213EFFE8D184C9 /* Pods_XMPPColibri.framework */,
+				0E9B409B4AF6ED15D2FA8DD5 /* Pods_XMPPColibri_XMPPColibriUITests.framework */,
+				0E326F76C806390868B4ECC9 /* Pods_XMPPColibriTests.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		782E58692428D8AF00CDFF55 /* TrackLogic */ = {
+			isa = PBXGroup;
+			children = (
+				782E586A2428D8AF00CDFF55 /* TrackMuteDetector.swift */,
+			);
+			path = TrackLogic;
+			sourceTree = "<group>";
+		};
+		78349893239E8AC500ADA6F8 = {
+			isa = PBXGroup;
+			children = (
+				7834989E239E8AC600ADA6F8 /* XMPPColibri */,
+				783498B5239E8AC700ADA6F8 /* XMPPColibriTests */,
+				7834989D239E8AC600ADA6F8 /* Products */,
+				0C11C3116620525A98D30618 /* Pods */,
+				63C850BA04FA119F36A550D2 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		7834989D239E8AC600ADA6F8 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				7834989C239E8AC600ADA6F8 /* XMPPColibri.app */,
+				783498B2239E8AC700ADA6F8 /* XMPPColibriTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		7834989E239E8AC600ADA6F8 /* XMPPColibri */ = {
+			isa = PBXGroup;
+			children = (
+				789FDD4D23B0E6D200E94613 /* Notifications */,
+				789FDD4C23B0E26F00E94613 /* XMPPColibri.entitlements */,
+				7851A62F23AA7DE100D32FA5 /* Jicofo */,
+				78518E3123A79D6900982A0A /* Config.swift */,
+				78518E2A23A79D6900982A0A /* Screens */,
+				7834989F239E8AC600ADA6F8 /* AppDelegate.swift */,
+				783498A8239E8AC700ADA6F8 /* Assets.xcassets */,
+				783498AA239E8AC700ADA6F8 /* LaunchScreen.storyboard */,
+				783498AD239E8AC700ADA6F8 /* Info.plist */,
+			);
+			path = XMPPColibri;
+			sourceTree = "<group>";
+		};
+		783498B5239E8AC700ADA6F8 /* XMPPColibriTests */ = {
+			isa = PBXGroup;
+			children = (
+				783498B8239E8AC700ADA6F8 /* Info.plist */,
+				78A1267623A170FC0020A87C /* XMPPColibriIntegrationTests.swift */,
+				7883F56E2445D8480075FEC9 /* jingle_accept.xml */,
+				784A69262447855400D3F105 /* XMPPColibriJingleTests.swift */,
+				784A692B244867C300D3F105 /* jingle_candidate.xml */,
+			);
+			path = XMPPColibriTests;
+			sourceTree = "<group>";
+		};
+		783F099224112036003B288A /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				783F09932411204E003B288A /* DDXMLElement+Jicofo.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		78518E2A23A79D6900982A0A /* Screens */ = {
+			isa = PBXGroup;
+			children = (
+				78518E2B23A79D6900982A0A /* VideoScreen */,
+				78518E2E23A79D6900982A0A /* MainScreen */,
+			);
+			path = Screens;
+			sourceTree = "<group>";
+		};
+		78518E2B23A79D6900982A0A /* VideoScreen */ = {
+			isa = PBXGroup;
+			children = (
+				78518E2C23A79D6900982A0A /* VideoViewController.xib */,
+				78518E2D23A79D6900982A0A /* VideoViewController.swift */,
+			);
+			path = VideoScreen;
+			sourceTree = "<group>";
+		};
+		78518E2E23A79D6900982A0A /* MainScreen */ = {
+			isa = PBXGroup;
+			children = (
+				78518E2F23A79D6900982A0A /* MainViewController.xib */,
+				78518E3023A79D6900982A0A /* MainViewController.swift */,
+			);
+			path = MainScreen;
+			sourceTree = "<group>";
+		};
+		7851A62F23AA7DE100D32FA5 /* Jicofo */ = {
+			isa = PBXGroup;
+			children = (
+				78B57095242D15880073BCE9 /* ConnectionType.swift */,
+				786581BC240558E300A99250 /* Logger.swift */,
+				78B0DFD923D9EF20004343A2 /* CallKit */,
+				78B0DFD823D9EF05004343A2 /* XMPP */,
+				78B0DFD723D9EEF0004343A2 /* WebRTC */,
+				783498E6239FBBD100ADA6F8 /* CallManager.swift */,
+				78CE28D523ABEEEE00270F31 /* CallManagerState.swift */,
+				78CE28DB23AD051800270F31 /* CallManagerDelegate.swift */,
+				783F099524114099003B288A /* VideoResolution.swift */,
+			);
+			path = Jicofo;
+			sourceTree = "<group>";
+		};
+		788321DC242B786900AB4B97 /* Jitsi */ = {
+			isa = PBXGroup;
+			children = (
+				788321DD242B788600AB4B97 /* JitsiStatsMessage.swift */,
+			);
+			path = Jitsi;
+			sourceTree = "<group>";
+		};
+		789FDD4D23B0E6D200E94613 /* Notifications */ = {
+			isa = PBXGroup;
+			children = (
+				789FDD4E23B0E6E000E94613 /* NotificationService.swift */,
+				789FDD5023B0EDDF00E94613 /* NotificationConfig.swift */,
+			);
+			path = Notifications;
+			sourceTree = "<group>";
+		};
+		78B0DFD723D9EEF0004343A2 /* WebRTC */ = {
+			isa = PBXGroup;
+			children = (
+				788321DC242B786900AB4B97 /* Jitsi */,
+				782E58692428D8AF00CDFF55 /* TrackLogic */,
+				78518E3B23A79D6900982A0A /* RTCStates.swift */,
+				78A9A65C23C635F400103D02 /* RTCLegacyStatsReport+Jicofo.swift */,
+				78A32D3923C4ED5F008D8BCA /* DataChannelHandler.swift */,
+				78CE28D723ABFC5500270F31 /* PeerConnectionSession.swift */,
+				78B0DFDA23D9EF6C004343A2 /* SessionControl.swift */,
+			);
+			path = WebRTC;
+			sourceTree = "<group>";
+		};
+		78B0DFD823D9EF05004343A2 /* XMPP */ = {
+			isa = PBXGroup;
+			children = (
+				783F099224112036003B288A /* Extensions */,
+				783498E8239FEC7E00ADA6F8 /* SignalingCommunication.swift */,
+				7851A63023AA85DA00D32FA5 /* UserInformation.swift */,
+				78CE28C823AA887200270F31 /* UserInformation+XMPP.swift */,
+				78CE28CA23AA889000270F31 /* SignalingCommunicationDelegate.swift */,
+			);
+			path = XMPP;
+			sourceTree = "<group>";
+		};
+		78B0DFD923D9EF20004343A2 /* CallKit */ = {
+			isa = PBXGroup;
+			children = (
+				78A9A65E23C7B0A000103D02 /* NSUserActivity+CallKit.swift */,
+				78CE28DD23AD26B300270F31 /* CallKitInteractor.swift */,
+			);
+			path = CallKit;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		7834989B239E8AC600ADA6F8 /* XMPPColibri */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 783498C6239E8AC700ADA6F8 /* Build configuration list for PBXNativeTarget "XMPPColibri" */;
+			buildPhases = (
+				A2BE049D020BAA887D07DF33 /* [CP] Check Pods Manifest.lock */,
+				78349898239E8AC600ADA6F8 /* Sources */,
+				78349899239E8AC600ADA6F8 /* Frameworks */,
+				7834989A239E8AC600ADA6F8 /* Resources */,
+				BD8DEB3EFDA4FE0E00D06778 /* [CP] Embed Pods Frameworks */,
+				783498E4239EAE6B00ADA6F8 /* Embed App Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = XMPPColibri;
+			productName = XMPPColibri;
+			productReference = 7834989C239E8AC600ADA6F8 /* XMPPColibri.app */;
+			productType = "com.apple.product-type.application";
+		};
+		783498B1239E8AC700ADA6F8 /* XMPPColibriTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 783498C9239E8AC700ADA6F8 /* Build configuration list for PBXNativeTarget "XMPPColibriTests" */;
+			buildPhases = (
+				693936274951D0B282FC9258 /* [CP] Check Pods Manifest.lock */,
+				783498AE239E8AC700ADA6F8 /* Sources */,
+				783498AF239E8AC700ADA6F8 /* Frameworks */,
+				783498B0239E8AC700ADA6F8 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				783498B4239E8AC700ADA6F8 /* PBXTargetDependency */,
+			);
+			name = XMPPColibriTests;
+			productName = XMPPColibriTests;
+			productReference = 783498B2239E8AC700ADA6F8 /* XMPPColibriTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		78349894239E8AC500ADA6F8 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1120;
+				LastUpgradeCheck = 1230;
+				ORGANIZATIONNAME = "Future Workshops";
+				TargetAttributes = {
+					7834989B239E8AC600ADA6F8 = {
+						CreatedOnToolsVersion = 11.2.1;
+					};
+					783498B1239E8AC700ADA6F8 = {
+						CreatedOnToolsVersion = 11.2.1;
+						TestTargetID = 7834989B239E8AC600ADA6F8;
+					};
+				};
+			};
+			buildConfigurationList = 78349897239E8AC500ADA6F8 /* Build configuration list for PBXProject "XMPPColibri" */;
+			compatibilityVersion = "Xcode 9.3";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 78349893239E8AC500ADA6F8;
+			productRefGroup = 7834989D239E8AC600ADA6F8 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				7834989B239E8AC600ADA6F8 /* XMPPColibri */,
+				783498B1239E8AC700ADA6F8 /* XMPPColibriTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		7834989A239E8AC600ADA6F8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				783498AC239E8AC700ADA6F8 /* LaunchScreen.storyboard in Resources */,
+				78518E3E23A79D6900982A0A /* VideoViewController.xib in Resources */,
+				783498A9239E8AC700ADA6F8 /* Assets.xcassets in Resources */,
+				78518E4023A79D6900982A0A /* MainViewController.xib in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		783498B0239E8AC700ADA6F8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				784A692C244867C300D3F105 /* jingle_candidate.xml in Resources */,
+				7883F56F2445D8480075FEC9 /* jingle_accept.xml in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		693936274951D0B282FC9258 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-XMPPColibriTests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		A2BE049D020BAA887D07DF33 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-XMPPColibri-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		BD8DEB3EFDA4FE0E00D06778 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-XMPPColibri/Pods-XMPPColibri-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-XMPPColibri/Pods-XMPPColibri-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-XMPPColibri/Pods-XMPPColibri-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		78349898239E8AC600ADA6F8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				78518E3F23A79D6900982A0A /* VideoViewController.swift in Sources */,
+				78CE28DE23AD26B300270F31 /* CallKitInteractor.swift in Sources */,
+				78A9A65D23C635F400103D02 /* RTCLegacyStatsReport+Jicofo.swift in Sources */,
+				789FDD5123B0EDDF00E94613 /* NotificationConfig.swift in Sources */,
+				786581BD240558E300A99250 /* Logger.swift in Sources */,
+				78B57096242D15890073BCE9 /* ConnectionType.swift in Sources */,
+				78518E4223A79D6900982A0A /* Config.swift in Sources */,
+				78CE28D823ABFC5500270F31 /* PeerConnectionSession.swift in Sources */,
+				783498E7239FBBD100ADA6F8 /* CallManager.swift in Sources */,
+				783498E9239FEC7E00ADA6F8 /* SignalingCommunication.swift in Sources */,
+				7851A63123AA85DA00D32FA5 /* UserInformation.swift in Sources */,
+				783F099624114099003B288A /* VideoResolution.swift in Sources */,
+				78518E4923A79D6900982A0A /* RTCStates.swift in Sources */,
+				78CE28DC23AD051800270F31 /* CallManagerDelegate.swift in Sources */,
+				789FDD4F23B0E6E000E94613 /* NotificationService.swift in Sources */,
+				78B0DFDB23D9EF6C004343A2 /* SessionControl.swift in Sources */,
+				783498A0239E8AC600ADA6F8 /* AppDelegate.swift in Sources */,
+				78CE28C923AA887200270F31 /* UserInformation+XMPP.swift in Sources */,
+				788321DE242B788600AB4B97 /* JitsiStatsMessage.swift in Sources */,
+				78518E4123A79D6900982A0A /* MainViewController.swift in Sources */,
+				78A32D3A23C4ED60008D8BCA /* DataChannelHandler.swift in Sources */,
+				78CE28D623ABEEEE00270F31 /* CallManagerState.swift in Sources */,
+				782E586B2428D8AF00CDFF55 /* TrackMuteDetector.swift in Sources */,
+				78A9A65F23C7B0A000103D02 /* NSUserActivity+CallKit.swift in Sources */,
+				783F09942411204E003B288A /* DDXMLElement+Jicofo.swift in Sources */,
+				78CE28CB23AA889000270F31 /* SignalingCommunicationDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		783498AE239E8AC700ADA6F8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				784A69272447855400D3F105 /* XMPPColibriJingleTests.swift in Sources */,
+				78A1267723A170FC0020A87C /* XMPPColibriIntegrationTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		783498B4239E8AC700ADA6F8 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7834989B239E8AC600ADA6F8 /* XMPPColibri */;
+			targetProxy = 783498B3239E8AC700ADA6F8 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		783498AA239E8AC700ADA6F8 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				783498AB239E8AC700ADA6F8 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		783498C4239E8AC700ADA6F8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_BITCODE = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		783498C5239E8AC700ADA6F8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_BITCODE = NO;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		783498C7239E8AC700ADA6F8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = B22D38E170812AFD293C2B8C /* Pods-XMPPColibri.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = XMPPColibri/XMPPColibri.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Manual;
+				DEVELOPMENT_TEAM = BQHMJ2C6RL;
+				INFOPLIST_FILE = XMPPColibri/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.futureworkshops.XMPPColibri;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = XMPPColibri;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		783498C8239E8AC700ADA6F8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 0DDAFD5BF31D1F29556B40F2 /* Pods-XMPPColibri.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = XMPPColibri/XMPPColibri.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Manual;
+				DEVELOPMENT_TEAM = BQHMJ2C6RL;
+				INFOPLIST_FILE = XMPPColibri/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.futureworkshops.XMPPColibri;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = XMPPColibri;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		783498CA239E8AC700ADA6F8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 037621428488365D73F851C6 /* Pods-XMPPColibriTests.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = F94732585Z;
+				INFOPLIST_FILE = XMPPColibriTests/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.2;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.futureworkshops.XMPPColibriTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/XMPPColibri.app/XMPPColibri";
+			};
+			name = Debug;
+		};
+		783498CB239E8AC700ADA6F8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = E40E89EE533F950C720FAFCB /* Pods-XMPPColibriTests.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = F94732585Z;
+				INFOPLIST_FILE = XMPPColibriTests/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.2;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.futureworkshops.XMPPColibriTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/XMPPColibri.app/XMPPColibri";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		78349897239E8AC500ADA6F8 /* Build configuration list for PBXProject "XMPPColibri" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				783498C4239E8AC700ADA6F8 /* Debug */,
+				783498C5239E8AC700ADA6F8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		783498C6239E8AC700ADA6F8 /* Build configuration list for PBXNativeTarget "XMPPColibri" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				783498C7239E8AC700ADA6F8 /* Debug */,
+				783498C8239E8AC700ADA6F8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		783498C9239E8AC700ADA6F8 /* Build configuration list for PBXNativeTarget "XMPPColibriTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				783498CA239E8AC700ADA6F8 /* Debug */,
+				783498CB239E8AC700ADA6F8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 78349894239E8AC500ADA6F8 /* Project object */;
+}

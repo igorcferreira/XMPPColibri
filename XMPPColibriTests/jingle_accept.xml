@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<iq from="pxhm1g1qlwrhdurq@stc.skylinedynamics.com/yd-WYUTV" id="3ZqyT-375" to="7a85bd33c52a4dadbd232e5974b1a462@conference.stc.skylinedynamics.com/Z7pAM1rt" type="set" xmlns="jabber:client">
+  <jingle action="session-accept" initiator="7a85bd33c52a4dadbd232e5974b1a462@conference.stc.skylinedynamics.com/Z7pAM1rt" responder="pxhm1g1qlwrhdurq@stc.skylinedynamics.com/yd-WYUTV" sid="fee8e825-e3dd-49c9-9814-d45188e78068" xmlns="urn:xmpp:jingle:1">
+    <content name="audio" senders="both">
+      <description media="audio" xmlns="urn:xmpp:jingle:apps:rtp:1">
+        <payload-type channels="2" clockrate="48000" id="111" name="opus">
+          <parameter name="minptime" value="10"/>
+          <parameter name="useinbandfec" value="1"/>
+          <rtcp-fb type="transport-cc" xmlns="urn:xmpp:jingle:apps:rtp:rtcp-fb:0"/>
+        </payload-type>
+        <payload-type channels="1" clockrate="16000" id="103" name="ISAC"/>
+        <payload-type channels="1" clockrate="32000" id="104" name="ISAC"/>
+        <payload-type channels="1" clockrate="8000" id="9" name="G722"/>
+        <payload-type channels="1" clockrate="8000" id="102" name="ILBC"/>
+        <payload-type channels="1" clockrate="8000" id="0" name="PCMU"/>
+        <payload-type channels="1" clockrate="8000" id="8" name="PCMA"/>
+        <payload-type channels="1" clockrate="32000" id="106" name="CN"/>
+        <payload-type channels="1" clockrate="16000" id="105" name="CN"/>
+        <payload-type channels="1" clockrate="8000" id="13" name="CN"/>
+        <payload-type channels="1" clockrate="48000" id="110" name="telephone-event"/>
+        <payload-type channels="1" clockrate="32000" id="112" name="telephone-event"/>
+        <payload-type channels="1" clockrate="16000" id="113" name="telephone-event"/>
+        <payload-type channels="1" clockrate="8000" id="126" name="telephone-event"/>
+        <rtp-hdrext id="1" uri="urn:ietf:params:rtp-hdrext:ssrc-audio-level" xmlns="urn:xmpp:jingle:apps:rtp:rtp-hdrext:0"/>
+        <rtp-hdrext id="2" uri="http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time" xmlns="urn:xmpp:jingle:apps:rtp:rtp-hdrext:0"/>
+        <rtp-hdrext id="3" uri="http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01" xmlns="urn:xmpp:jingle:apps:rtp:rtp-hdrext:0"/>
+        <source ssrc="3492177326" xmlns="urn:xmpp:jingle:apps:rtp:ssma:0">
+          <parameter name="cname" value="f1AzjeI71sEMNL/1"/>
+          <parameter name="msid" value="6869506851051817326 6869506851051817326a0"/>
+          <parameter name="mslabel" value="6869506851051817326"/>
+          <parameter name="label" value="6869506851051817326a0"/>
+        </source>
+        <rtcp-mux/>
+      </description>
+      <transport options="trickle" pwd="loZnZ17qloM9+1dM07wgudWm" ufrag="P+p0" xmlns="urn:xmpp:jingle:transports:ice-udp:1">
+        <rtcp-mux/>
+        <fingerprint hash="sha-256" setup="active" xmlns="urn:xmpp:jingle:apps:dtls:0">20:B6:F6:13:88:35:AE:B9:58:0C:8D:F1:AB:51:1E:3A:CC:00:D9:9E:9C:AA:CC:8D:13:60:13:CE:4D:DA:6A:9E</fingerprint>
+      </transport>
+      <bundle xmlns="http://estos.de/ns/bundle"/>
+    </content>
+    <content name="video" senders="initiator">
+      <description media="video" xmlns="urn:xmpp:jingle:apps:rtp:1">
+        <payload-type channels="1" clockrate="90000" id="96" name="VP8">
+          <rtcp-fb type="goog-remb" xmlns="urn:xmpp:jingle:apps:rtp:rtcp-fb:0"/>
+          <rtcp-fb type="transport-cc" xmlns="urn:xmpp:jingle:apps:rtp:rtcp-fb:0"/>
+          <rtcp-fb subtype="fir" type="ccm" xmlns="urn:xmpp:jingle:apps:rtp:rtcp-fb:0"/>
+          <rtcp-fb type="nack" xmlns="urn:xmpp:jingle:apps:rtp:rtcp-fb:0"/>
+          <rtcp-fb subtype="pli" type="nack" xmlns="urn:xmpp:jingle:apps:rtp:rtcp-fb:0"/>
+        </payload-type>
+        <payload-type channels="1" clockrate="90000" id="97" name="rtx">
+          <parameter name="apt" value="96"/>
+        </payload-type>
+        <payload-type channels="1" clockrate="90000" id="98" name="VP9">
+          <rtcp-fb type="goog-remb" xmlns="urn:xmpp:jingle:apps:rtp:rtcp-fb:0"/>
+          <rtcp-fb type="transport-cc" xmlns="urn:xmpp:jingle:apps:rtp:rtcp-fb:0"/>
+          <rtcp-fb subtype="fir" type="ccm" xmlns="urn:xmpp:jingle:apps:rtp:rtcp-fb:0"/>
+          <rtcp-fb type="nack" xmlns="urn:xmpp:jingle:apps:rtp:rtcp-fb:0"/>
+          <rtcp-fb subtype="pli" type="nack" xmlns="urn:xmpp:jingle:apps:rtp:rtcp-fb:0"/>
+        </payload-type>
+        <payload-type channels="1" clockrate="90000" id="99" name="rtx">
+          <parameter name="apt" value="98"/>
+        </payload-type>
+        <payload-type channels="1" clockrate="90000" id="127" name="red"/>
+        <payload-type channels="1" clockrate="90000" id="124" name="rtx">
+          <parameter name="apt" value="127"/>
+        </payload-type>
+        <payload-type channels="1" clockrate="90000" id="125" name="ulpfec"/>
+        <rtp-hdrext id="14" uri="urn:ietf:params:rtp-hdrext:toffset" xmlns="urn:xmpp:jingle:apps:rtp:rtp-hdrext:0"/>
+        <rtp-hdrext id="2" uri="http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time" xmlns="urn:xmpp:jingle:apps:rtp:rtp-hdrext:0"/>
+        <rtp-hdrext id="13" uri="urn:3gpp:video-orientation" xmlns="urn:xmpp:jingle:apps:rtp:rtp-hdrext:0"/>
+        <rtp-hdrext id="3" uri="http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01" xmlns="urn:xmpp:jingle:apps:rtp:rtp-hdrext:0"/>
+        <rtp-hdrext id="5" uri="http://www.webrtc.org/experiments/rtp-hdrext/playout-delay" xmlns="urn:xmpp:jingle:apps:rtp:rtp-hdrext:0"/>
+        <rtp-hdrext id="6" uri="http://www.webrtc.org/experiments/rtp-hdrext/video-content-type" xmlns="urn:xmpp:jingle:apps:rtp:rtp-hdrext:0"/>
+        <rtp-hdrext id="7" uri="http://www.webrtc.org/experiments/rtp-hdrext/video-timing" xmlns="urn:xmpp:jingle:apps:rtp:rtp-hdrext:0"/>
+        <rtp-hdrext id="8" uri="http://tools.ietf.org/html/draft-ietf-avtext-framemarking-07" xmlns="urn:xmpp:jingle:apps:rtp:rtp-hdrext:0"/>
+        <rtp-hdrext id="9" uri="http://www.webrtc.org/experiments/rtp-hdrext/color-space" xmlns="urn:xmpp:jingle:apps:rtp:rtp-hdrext:0"/>
+        <source ssrc="2114458883" xmlns="urn:xmpp:jingle:apps:rtp:ssma:0">
+          <parameter name="cname" value="f1AzjeI71sEMNL/1"/>
+          <parameter name="msid" value="6869506851051817326 6869506851051817326v0"/>
+          <parameter name="mslabel" value="6869506851051817326"/>
+          <parameter name="label" value="6869506851051817326v0"/>
+        </source>
+        <source ssrc="4117614618" xmlns="urn:xmpp:jingle:apps:rtp:ssma:0">
+          <parameter name="cname" value="f1AzjeI71sEMNL/1"/>
+          <parameter name="msid" value="6869506851051817326 6869506851051817326v0"/>
+          <parameter name="mslabel" value="6869506851051817326"/>
+          <parameter name="label" value="6869506851051817326v0"/>
+        </source>
+        <ssrc-group semantics="FID" xmlns="urn:xmpp:jingle:apps:rtp:ssma:0">
+          <source ssrc="2114458883" xmlns="urn:xmpp:jingle:apps:rtp:ssma:0"/>
+          <source ssrc="4117614618" xmlns="urn:xmpp:jingle:apps:rtp:ssma:0"/>
+        </ssrc-group>
+        <rtcp-mux/>
+      </description>
+      <transport options="trickle" pwd="loZnZ17qloM9+1dM07wgudWm" ufrag="P+p0" xmlns="urn:xmpp:jingle:transports:ice-udp:1">
+        <rtcp-mux/>
+        <fingerprint hash="sha-256" setup="active" xmlns="urn:xmpp:jingle:apps:dtls:0">20:B6:F6:13:88:35:AE:B9:58:0C:8D:F1:AB:51:1E:3A:CC:00:D9:9E:9C:AA:CC:8D:13:60:13:CE:4D:DA:6A:9E</fingerprint>
+      </transport>
+      <bundle xmlns="http://estos.de/ns/bundle"/>
+    </content>
+    <group semantics="BUNDLE" xmlns="urn:xmpp:jingle:apps:grouping:0">
+      <content name="audio"/>
+      <content name="video"/>
+    </group>
+  </jingle>
+</iq>

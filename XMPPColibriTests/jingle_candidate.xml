@@ -1,0 +1,10 @@
+<iq xmlns='jabber:client' to='zwnmyx6bujjjeqig@stc.skylinedynamics.com/k_-H0Wpr' from='e98a12fb8a5b44a2bb66b563860bdb61@conference.stc.skylinedynamics.com/xERBXiqS' id='endubXl4NmJ1ampqZXFpZ0BzdGMuc2t5bGluZWR5bmFtaWNzLmNvbS9rXy1IMFdwcgBJNmFCQS0zMTMArbRi9TvZ+l5T0yi6gKqFcA==' type='set'>
+  <jingle xmlns='urn:xmpp:jingle:1' sid='6a3c32c4-a182-4fc0-bc97-8c8ca484efaf' action='transport-info' initiator='andazcpdordv15on@stc.skylinedynamics.com/xERBXiqS'>
+    <content name='audio' creator='initiator'>
+      <transport xmlns='urn:xmpp:jingle:transports:ice-udp:1' pwd='YgsVvZZ8DfsG4J6iqeK62ta0' ufrag='wlwe'>
+        <fingerprint xmlns='urn:xmpp:jingle:apps:dtls:0' hash='sha-256' setup='active'>95:58:94:1A:93:B1:22:30:4E:9F:E8:AF:A9:FC:5A:E6:77:A1:A5:B0:A4:B7:C5:A2:4C:89:62:AA:59:45:63:B9</fingerprint>
+        <candidate component='1' generation='0' network='5' ip='192.168.232.2' port='60516' priority='2122260223' type='host' id='31959ec0-9be1-42e3-a051-79c5575dbef5' foundation='3362660723' protocol='udp'/>
+      </transport>
+    </content>
+  </jingle>
+</iq>
